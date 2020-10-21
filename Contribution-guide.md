@@ -1,4 +1,4 @@
-## So you forged the greatest Eldewrito map and want to share it with the zgaf community? 
+## So you forged the greatest Eldewrito map in history and want to share it with the zgaf community? 
 
 __Prerequisites__
 * A working knowledge of git (This is not a guide on how to use git, nor will we help you learn. There are plenty of great resources for this online)
