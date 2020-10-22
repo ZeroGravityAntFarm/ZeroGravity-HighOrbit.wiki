@@ -14,7 +14,7 @@ __Prerequisites__
 ### Cool story bro, how do I upload my map?
 
 1. First, clone the ZeroGravity-HighOrbit repository to your computer (we like to use git desktop). Switch to the **Stage** branch as your working branch. Open the repository in a file browser.
-2. Create a new empty file in **ZeroGravity-HighOrbit\maps\**. Place your sandbox.map and variant file into this file you created. This file should be the name of the map you have made. Your map file must be sandbox.map or else it will break the server. Likewise for the variant. See below for an example.
+2. Create a new empty file in ZeroGravity-HighOrbit\maps\. Place your sandbox.map and variant file into this file you created. This file should be the name of the map you have made. Your map file must be sandbox.map or else it will break the server. Likewise for the variant. See below for an example.
 ```
 ├───ZeroGravity-HighOrbit
 │   └───maps
